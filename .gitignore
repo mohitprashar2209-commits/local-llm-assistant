@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+knowledge_base/cache.db
+knowledge_base/chroma_store/
+app/knowledge_base/chroma_store/

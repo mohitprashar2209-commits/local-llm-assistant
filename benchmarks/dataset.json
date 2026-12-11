@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the minimum attendance required at LPU to be eligible for End-Term Examinations (ETE)?",
+    "gold_answer": "Students must maintain a minimum of 75% physical attendance in each course to be eligible for End-Term Examinations (ETE). Attendance also carries up to 5 marks in the course evaluation scheme."
+  },
+  {
+    "question": "How does the LPU gate pass and outpass system work for hostel students?",
+    "gold_answer": "Hostel students must apply for a digital outpass via the UMS portal or LPU Touch app. For night and home leaves, automated SMS verification is sent to the registered parents' phone number, and warden approval is required before the gate pass is sanctioned."
+  },
+  {
+    "question": "What are the rules regarding Dream and Super Dream placement packages at LPU?",
+    "gold_answer": "LPU categorizes placements into Regular (up to 5-6 LPA), Dream (6 to 10 LPA), and Super Dream (> 10 LPA). Once a student accepts a Super Dream offer, they are categorized as 'Placed and Out' and barred from further campus drives."
+  },
+  {
+    "question": "What is the 'E' grade at LPU and how can a student clear it?",
+    "gold_answer": "An 'E' grade denotes Re-appear. A student can clear it through Option I by taking the Re-appear ETE exam while carrying forward their previous CA and attendance marks, or through Option II by re-registering for the entire course in a regular or summer term."
+  },
+  {
+    "question": "What is PEP at LPU and why is it mandatory?",
+    "gold_answer": "PEP (Professional Enhancement Programme) is an industry-readiness training program integrated into the curriculum covering quantitative aptitude, verbal ability, competitive coding, and soft skills. Minimum 75% attendance in PEP is mandatory to sit for campus placement drives."
+  },
+  {
+    "question": "What is the maximum duration to complete a 4-year B.Tech program at LPU under the N+2 rule?",
+    "gold_answer": "Under the N + 2 rule, the maximum allowable duration to complete a 4-year B.Tech degree at LPU is 6 years."
+  },
+  {
+    "question": "What is the hostel in-time curfew at LPU?",
+    "gold_answer": "The standard in-time curfew for students in LPU Boys Hostels (BH) and Girls Hostels (GH) is 9:00 PM, with study and silence hours enforced between 10:00 PM and 6:00 AM."
+  },
+  {
+    "question": "How can an LPU student submit medical leave to condone attendance shortage?",
+    "gold_answer": "Medical certificates from Uni-Hospital (Shanti Devi Mittal Hospital) or certified government hospitals must be submitted on UMS within 3 working days of resuming classes to condone attendance down to a minimum of 65%."
+  },
+  {
+    "question": "What role does UMS play in student academic life at LPU?",
+    "gold_answer": "UMS (University Management System) is the centralized digital portal used for tracking real-time attendance, viewing timetables and marks, applying for hostel leaves and gate passes, paying fees, and lodging grievances via RMS."
+  },
+  {
+    "question": "What is the passing grade and minimum grade point on the LPU 10-point scale?",
+    "gold_answer": "The minimum passing letter grade is 'D', which corresponds to 4.0 grade points on the 10-point grading scale. 'E' denotes re-appear and 'F' denotes fail."
+  }
+]

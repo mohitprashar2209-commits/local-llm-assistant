@@ -1,0 +1,10 @@
+ollama
+chromadb
+streamlit
+presidio-analyzer
+presidio-anonymizer
+spacy
+rouge-score
+psutil
+matplotlib
+pandas

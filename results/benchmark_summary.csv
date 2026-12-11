@@ -1,0 +1,4 @@
+Model,Avg Latency (s),Avg Tokens/s,Avg ROUGE-1,Avg ROUGE-2,Avg ROUGE-L,Avg Memory (MB),Success Rate
+phi3:mini,15.47,15.1,0.2727,0.1327,0.2182,141,100%
+mistral:latest,23.36,6.2,0.3085,0.1260,0.2166,133,100%
+llama3.1:latest,35.98,4.8,0.2712,0.1124,0.2096,16,100%
